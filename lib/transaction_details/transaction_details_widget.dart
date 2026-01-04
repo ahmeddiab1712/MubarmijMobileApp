@@ -2,12 +2,9 @@ import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import '/flutter_flow/flutter_flow_widgets.dart';
-import 'dart:ui';
 import '/index.dart';
-import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:provider/provider.dart';
 import 'transaction_details_model.dart';
 export 'transaction_details_model.dart';
 
@@ -153,7 +150,7 @@ class _TransactionDetailsWidgetState extends State<TransactionDetailsWidget> {
                                       16.0, 0.0, 0.0, 0.0),
                                   child: Text(
                                     valueOrDefault<String>(
-                                      widget!.title,
+                                      widget.title,
                                       'Title',
                                     ),
                                     style: FlutterFlowTheme.of(context)
@@ -319,7 +316,7 @@ class _TransactionDetailsWidgetState extends State<TransactionDetailsWidget> {
                                                   ),
                                                   Text(
                                                     valueOrDefault<String>(
-                                                      widget!.uid,
+                                                      widget.uid,
                                                       '0',
                                                     ),
                                                     style: FlutterFlowTheme.of(
@@ -387,7 +384,7 @@ class _TransactionDetailsWidgetState extends State<TransactionDetailsWidget> {
                                                         ),
                                                   ),
                                                   Text(
-                                                    widget!.added!,
+                                                    widget.added!,
                                                     style: FlutterFlowTheme.of(
                                                             context)
                                                         .bodyMedium
@@ -458,7 +455,7 @@ class _TransactionDetailsWidgetState extends State<TransactionDetailsWidget> {
                                                         ),
                                                   ),
                                                   Text(
-                                                    widget!.date!,
+                                                    widget.date!,
                                                     style: FlutterFlowTheme.of(
                                                             context)
                                                         .bodyMedium
@@ -529,7 +526,7 @@ class _TransactionDetailsWidgetState extends State<TransactionDetailsWidget> {
                                                         ),
                                                   ),
                                                   Text(
-                                                    widget!.addeddate!,
+                                                    widget.addeddate!,
                                                     style: FlutterFlowTheme.of(
                                                             context)
                                                         .bodyMedium
@@ -601,7 +598,7 @@ class _TransactionDetailsWidgetState extends State<TransactionDetailsWidget> {
                                                   ),
                                                   Text(
                                                     valueOrDefault<String>(
-                                                      widget!.plus?.toString(),
+                                                      widget.plus?.toString(),
                                                       '0',
                                                     ),
                                                     style: FlutterFlowTheme.of(
@@ -672,7 +669,7 @@ class _TransactionDetailsWidgetState extends State<TransactionDetailsWidget> {
                                                   ),
                                                   Text(
                                                     valueOrDefault<String>(
-                                                      widget!.minus?.toString(),
+                                                      widget.minus?.toString(),
                                                       '0',
                                                     ),
                                                     style: FlutterFlowTheme.of(
@@ -747,8 +744,8 @@ class _TransactionDetailsWidgetState extends State<TransactionDetailsWidget> {
                                                         ),
                                                   ),
                                                   Text(
-                                                    ((widget!.plus!) -
-                                                            (widget!.minus!))
+                                                    ((widget.plus!) -
+                                                            (widget.minus!))
                                                         .toString(),
                                                     style: FlutterFlowTheme.of(
                                                             context)
@@ -832,7 +829,7 @@ class _TransactionDetailsWidgetState extends State<TransactionDetailsWidget> {
                                                   ),
                                                   Text(
                                                     valueOrDefault<String>(
-                                                      widget!.category,
+                                                      widget.category,
                                                       'category',
                                                     ),
                                                     style: FlutterFlowTheme.of(
@@ -901,7 +898,7 @@ class _TransactionDetailsWidgetState extends State<TransactionDetailsWidget> {
                                                   ),
                                                   Text(
                                                     valueOrDefault<String>(
-                                                      widget!.sub,
+                                                      widget.sub,
                                                       ' subcategory',
                                                     ),
                                                     style: FlutterFlowTheme.of(
@@ -979,7 +976,7 @@ class _TransactionDetailsWidgetState extends State<TransactionDetailsWidget> {
                                                   .fromSTEB(0.0, 8.0, 0.0, 0.0),
                                               child: Text(
                                                 valueOrDefault<String>(
-                                                  widget!.description,
+                                                  widget.description,
                                                   'No Description',
                                                 ),
                                                 style:
@@ -1022,7 +1019,7 @@ class _TransactionDetailsWidgetState extends State<TransactionDetailsWidget> {
                                                         0.0, 50.0, 0.0, 0.0),
                                                 child: FFButtonWidget(
                                                   onPressed: () async {
-                                                    await widget!.transID!
+                                                    await widget.transID!
                                                         .delete();
 
                                                     context.pushNamed(

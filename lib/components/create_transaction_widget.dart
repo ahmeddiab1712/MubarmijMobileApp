@@ -7,18 +7,13 @@ import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import '/flutter_flow/flutter_flow_widgets.dart';
 import '/flutter_flow/form_field_controller.dart';
-import 'dart:math';
-import 'dart:ui';
 import '/index.dart';
-import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:collection/collection.dart';
 import 'package:easy_debounce/easy_debounce.dart';
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:flutter_animate/flutter_animate.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:provider/provider.dart';
 import 'create_transaction_model.dart';
 export 'create_transaction_model.dart';
 
@@ -619,7 +614,7 @@ class _CreateTransactionWidgetState extends State<CreateTransactionWidget>
                               child: FlutterFlowDropDown<String>(
                                 controller: _model.categoryValueController ??=
                                     FormFieldController<String>(null),
-                                options: widget!.categorylist!
+                                options: widget.categorylist!
                                     .map((e) => e.category)
                                     .toList(),
                                 onChanged: (val) => safeSetState(
@@ -709,7 +704,7 @@ class _CreateTransactionWidgetState extends State<CreateTransactionWidget>
                                 controller:
                                     _model.subCategoryValueController ??=
                                         FormFieldController<String>(null),
-                                options: widget!.customerlist!
+                                options: widget.customerlist!
                                     .map((e) => e.customerName)
                                     .toList(),
                                 onChanged: (val) => safeSetState(

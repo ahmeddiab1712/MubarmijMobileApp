@@ -3,11 +3,9 @@ import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import '/flutter_flow/flutter_flow_widgets.dart';
-import 'dart:ui';
 import '/index.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:provider/provider.dart';
 import 's_m_s_verification_model.dart';
 export 's_m_s_verification_model.dart';
 
@@ -135,7 +133,7 @@ class _SMSVerificationWidgetState extends State<SMSVerificationWidget> {
                 ),
                 Text(
                   valueOrDefault<String>(
-                    widget!.mobileNumber,
+                    widget.mobileNumber,
                     '0',
                   ),
                   style: FlutterFlowTheme.of(context).bodyLarge.override(
@@ -649,7 +647,7 @@ class _SMSVerificationWidgetState extends State<SMSVerificationWidget> {
                     GoRouter.of(context).prepareAuthEvent();
                     final smsCodeVal =
                         '${_model.textController1.text}${_model.textController2.text}${_model.textController3.text}${_model.textController4.text}${_model.textController5.text}${_model.textController6.text}';
-                    if (smsCodeVal == null || smsCodeVal.isEmpty) {
+                    if (smsCodeVal.isEmpty) {
                       ScaffoldMessenger.of(context).showSnackBar(
                         SnackBar(
                           content: Text('Enter SMS verification code.'),
