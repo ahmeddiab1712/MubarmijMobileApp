@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "519544037368",
+    "project_id": "mubarmi-j-d9x73r",
+    "storage_bucket": "mubarmi-j-d9x73r.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:519544037368:android:94c8274d2d559b8349c00d",
+        "android_client_info": {
+          "package_name": "com.mycompany.mubarmij"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBV0tnwFg7sk5nLRNiiypj_bkBzH_BuN1Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,18 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "finance",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "added_month",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "added_date",
+          "order": "DESCENDING"
+        }
+      ]
+    }
+  ]
+}
